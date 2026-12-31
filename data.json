@@ -1,16 +1,6 @@
 {
   "europe": [
     {
-      "country": "德国",
-      "location": "全德国",
-      "name": "BNetzA 地面光伏招标 第三轮",
-      "capacity_mw": 3300,
-      "deadline": "2026-12-01",
-      "status": "已截止",
-      "source": "Bundesnetzagentur",
-      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Solaranlagen1/start.html"
-    },
-    {
       "country": "西班牙",
       "location": "西班牙",
       "name": "IDAE 可再生能源拍卖 — 光伏+储能（2026轮次）",
@@ -691,5 +681,5 @@
       "url": "https://www.energy.nsw.gov.au/nsw-plans-and-progress/major-state-projects/electricity-infrastructure-roadmap/asl-tenders"
     }
   ],
-  "updated_at": "2026-12-30 05:26"
+  "updated_at": "2026-12-31 05:28"
 }
